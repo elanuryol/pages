@@ -188,8 +188,8 @@
   
   .pilcrow {
     font-family: var(--font-mono);
-    font-style: normal;
-    font-size: 14px;
+    font-style: italic;
+    font-size: 27px;
     color: var(--red);
     font-weight: 600;
   }
@@ -255,12 +255,7 @@
     margin-bottom: 4px;
     max-width: 64ch;
   }
-  .cv-bullets li::before {
-    content: "â€“";
-    position: absolute;
-    left: 0;
-    color: var(--ink-dim);
-  }
+  #projeler .cv-bullets li { font-size: 14px; }
   
   /* Yetkinlikler: kategori gruplarÄ± (puanlama yok, dÃ¼z rozet listesi) */
   .skill-group { margin-bottom: 20px; }
