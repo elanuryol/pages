@@ -11,29 +11,29 @@
   
     function applyTheme(theme) {
       html.setAttribute("data-theme", theme);
-      toggleBtn.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
+      toggleBtn.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
       if (statusTheme) {
-        statusTheme.textContent = "Tema: " + (theme === "light" ? "açık" : "koyu");
+        statusTheme.textContent = "Tema: " + (theme === "dark" ? "koyu" : "açık");
       }
     }
   
     function getPreferredTheme() {
       var saved = localStorage.getItem(STORAGE_KEY);
       if (saved === "dark" || saved === "light") return saved;
-      return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     }
   
     applyTheme(getPreferredTheme());
   
     toggleBtn.addEventListener("click", function () {
       var current = html.getAttribute("data-theme");
-      var next = current === "light" ? "dark" : "light";
+      var next = current === "dark" ? "light" : "dark";
       applyTheme(next);
       localStorage.setItem(STORAGE_KEY, next);
     });
   
     /* =========================================================
-       SCROLL REVEAL — bölümler görünür olunca fade-in
+       SCROLL REVEAL — bölümler ve kenar kartları görünür olunca fade-in
        ========================================================= */
     var revealEls = document.querySelectorAll(".reveal");
   
@@ -47,57 +47,98 @@
             }
           });
         },
-        { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+        { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
       );
   
       revealEls.forEach(function (el) {
         revealObserver.observe(el);
       });
     } else {
-      // IntersectionObserver desteklenmiyorsa, doğrudan göster
-      revealEls.forEach(function (el) {
-        el.classList.add("in-view");
-      });
+      revealEls.forEach(function (el) { el.classList.add("in-view"); });
     }
   
     /* =========================================================
-       SCROLLSPY — aktif bölüme göre üstteki sekmeyi vurgula
+       YETKİNLİK GRAFİĞİ (Şekil 1) — düzenlemek için bu diziyi değiştir
+       level: 1 ile 5 arası bir sayı
        ========================================================= */
-    var sections = document.querySelectorAll("main .pane[id]");
-    var tabs = document.querySelectorAll(".tab");
-    var statusSection = document.getElementById("status-section");
-    var filenames = {
-      about: "about.md",
-      education: "education.json",
-      projects: "projects.js",
-      skills: "skills.css",
-      contact: "contact.sh"
-    };
+    var skillsData = [
+      { name: "Python", level: 5 },
+      { name: "JavaScript", level: 4 },
+      { name: "React", level: 4 },
+      { name: "SQL", level: 4 },
+      { name: "C++", level: 3 },
+      { name: "Docker", level: 3 }
+    ];
   
-    function setActiveTab(id) {
-      tabs.forEach(function (tab) {
-        var isActive = tab.getAttribute("data-section") === id;
-        tab.classList.toggle("active", isActive);
+    function renderSkillsChart() {
+      var svg = document.getElementById("skills-chart");
+      if (!svg) return;
+  
+      var width = 560;
+      var rowHeight = 34;
+      var topPad = 8;
+      var labelWidth = 130;
+      var barMaxWidth = 340;
+      var maxLevel = 5;
+  
+      var height = topPad * 2 + skillsData.length * rowHeight;
+      svg.setAttribute("viewBox", "0 0 " + width + " " + height);
+  
+      var svgNS = "http://www.w3.org/2000/svg";
+      var accentColors = ["var(--teal)", "var(--red)", "var(--amber)"];
+  
+      skillsData.forEach(function (skill, i) {
+        var y = topPad + i * rowHeight;
+        var barWidth = (skill.level / maxLevel) * barMaxWidth;
+        var color = accentColors[i % accentColors.length];
+  
+        // background track
+        var track = document.createElementNS(svgNS, "rect");
+        track.setAttribute("x", labelWidth);
+        track.setAttribute("y", y);
+        track.setAttribute("width", barMaxWidth);
+        track.setAttribute("height", 14);
+        track.setAttribute("rx", 3);
+        track.setAttribute("fill", "var(--rule-soft)");
+        svg.appendChild(track);
+  
+        // filled bar
+        var bar = document.createElementNS(svgNS, "rect");
+        bar.setAttribute("x", labelWidth);
+        bar.setAttribute("y", y);
+        bar.setAttribute("width", 0);
+        bar.setAttribute("height", 14);
+        bar.setAttribute("rx", 3);
+        bar.setAttribute("fill", color);
+        svg.appendChild(bar);
+  
+        // animate width in
+        requestAnimationFrame(function () {
+          bar.style.transition = "width 700ms ease " + (i * 70) + "ms";
+          bar.setAttribute("width", barWidth);
+        });
+  
+        // label
+        var label = document.createElementNS(svgNS, "text");
+        label.setAttribute("x", 0);
+        label.setAttribute("y", y + 11);
+        label.setAttribute("font-family", "IBM Plex Mono, monospace");
+        label.setAttribute("font-size", "13");
+        label.setAttribute("fill", "var(--ink-muted)");
+        label.textContent = skill.name;
+        svg.appendChild(label);
+  
+        // value
+        var value = document.createElementNS(svgNS, "text");
+        value.setAttribute("x", labelWidth + barMaxWidth + 10);
+        value.setAttribute("y", y + 11);
+        value.setAttribute("font-family", "IBM Plex Mono, monospace");
+        value.setAttribute("font-size", "12");
+        value.setAttribute("fill", "var(--ink-dim)");
+        value.textContent = skill.level + "/5";
+        svg.appendChild(value);
       });
-      if (statusSection && filenames[id]) {
-        statusSection.textContent = filenames[id];
-      }
     }
   
-    if ("IntersectionObserver" in window && sections.length) {
-      var spyObserver = new IntersectionObserver(
-        function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              setActiveTab(entry.target.id);
-            }
-          });
-        },
-        { threshold: 0, rootMargin: "-40% 0px -55% 0px" }
-      );
-  
-      sections.forEach(function (section) {
-        spyObserver.observe(section);
-      });
-    }
+    renderSkillsChart();
   })();
