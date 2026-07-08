@@ -1,11 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Documents</title>
+    <title>Kişisel Portfolyo | Online CV</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <header>
+        <nav class="nav-container">
+            <div class="logo">Portfolyo.cv</div>
+            <ul class="nav-links">
+                <li><a href="#about">Hakkımda</a></li>
+                <li><a href="#skills">Yetenekler</a></li>
+                <li><a href="#education">Eğitim</a></li>
+                <li><a href="#projects">Projeler</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeSlider" aria-label="Tema Değiştir">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="hero">
+            <div class="hero-text">
+                <h1>Merhaba, Ben [Adınız Soyadınız]</h1>
+                <h3>[Unvanınız / Bölümünüz]</h3>
+                <p>Buraya kendiniz hakkında kısa ve öz bir özet yazabilirsiniz. Hangi teknolojilerle ilgilendiğinizi, kariyer hedeflerinizi ve sizi neyin motive ettiğini anlatmak için harika bir alan.</p>
+                <div class="social-icons">
+                    <a href="https://github.com/github_kullanici_adiniz" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/linkedin_kullanici_adiniz" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:eposta@adresiniz.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2><i class="fas fa-laptop-code"></i> Teknolojik Yetenekler</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Programlama Dilleri</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item"><i class="fab fa-c"></i> C#</div>
+                        <div class="skill-item"><i class="fab fa-php"></i> PHP</div>
+                        <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Frameworkler & Teknolojiler</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item"><i class="fas fa-network-wired"></i> ASP.NET Core</div>
+                        <div class="skill-item"><i class="mobile-icon">📱</i> Flutter / Dart</div>
+                        <div class="skill-item"><i class="fab fa-bootstrap"></i> Bootstrap</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Araçlar & Veritabanı</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item"><i class="fas fa-database"></i> MySQL / SQL Server</div>
+                        <div class="skill-item"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2><i class="fas fa-graduation-cap"></i> Eğitim Geçmişi</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date">2022 - Devam Ediyor</span>
+                    <h3>[Üniversite Adı]</h3>
+                    <p>[Bölüm Adı]</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">2018 - 2022</span>
+                    <h3>[Lise Adı]</h3>
+                    <p>[Alan / Bölüm]</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2><i class="fas fa-code"></i> GitHub Projelerim</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div>
+                        <h3>Proje Adı 1</h3>
+                        <p>Bu projenin ne işe yaradığını, hangi problemi çözdüğünü kısaca açıklayan bir cümle yazın.</p>
+                        <div class="project-tags">
+                            <span class="tag">C#</span>
+                            <span class="tag">ASP.NET Core</span>
+                        </div>
+                    </div>
+                    <a href="#" class="project-link" target="_blank">GitHub'da Gör <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="project-card">
+                    <div>
+                        <h3>Proje Adı 2</h3>
+                        <p>Mobil uygulama veya web projenizin detayları, kullandığınız anahtar kütüphaneler.</p>
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                        </div>
+                    </div>
+                    <a href="#" class="project-link" target="_blank">GitHub'da Gör <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="project-card">
+                    <div>
+                        <h3>Proje Adı 3</h3>
+                        <p>Geliştirdiğiniz bir diğer web uygulaması veya veri analizi projesi.</p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                    </div>
+                    <a href="#" class="project-link" target="_blank">GitHub'da Gör <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 [Adınız Soyadınız]. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
