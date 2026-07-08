@@ -1,137 +1,209 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kişisel Portfolyo | Online CV</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elanur Yol — Bilgisayar Mühendisliği Öğrencisi</title>
+<!--<meta name="description" content="Ada Yılmaz'ın kişisel portfolyosu: özet, eğitim, projeler, yetkinlikler ve iletişim bilgileri."> -->
+
+<!-- TODO: Kendi bilgilerinle güncelle -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav class="nav-container">
-            <div class="logo">Portfolyo.cv</div>
-            <ul class="nav-links">
-                <li><a href="#about">Hakkımda</a></li>
-                <li><a href="#skills">Yetenekler</a></li>
-                <li><a href="#education">Eğitim</a></li>
-                <li><a href="#projects">Projeler</a></li>
-                <li>
-                    <button class="theme-toggle" id="themeSlider" aria-label="Tema Değiştir">
-                        <i class="fas fa-moon"></i>
-                    </button>
+<button id="theme-toggle" class="theme-toggle" aria-label="Açık/koyu temayı değiştir" aria-pressed="false">
+  <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="currentColor"/></svg>
+  <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="12" y1="1.5" x2="12" y2="4.5"/><line x1="12" y1="19.5" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4.5" y2="12"/><line x1="19.5" y1="12" x2="22.5" y2="12"/><line x1="4.4" y1="4.4" x2="6.5" y2="6.5"/><line x1="17.5" y1="17.5" x2="19.6" y2="19.6"/><line x1="4.4" y1="19.6" x2="6.5" y2="17.5"/><line x1="17.5" y1="6.5" x2="19.6" y2="4.4"/></g></svg>
+</button>
+
+<div class="page">
+
+  <header class="masthead">
+    <h1 class="cv-title reveal">Elanur Yol</h1>
+    <p class="cv-subtitle reveal">Bilgisayar Mühendisliği Öğrencisi</p>
+    <p class="cv-affil reveal">Atatürk Üniversitesi · Erzurum, Türkiye</p>
+  </header>
+
+  <hr class="rule-heavy">
+
+  <main class="journal">
+
+    <!-- ================= ~1 ÖZET ================= -->
+    <section class="entry" id="ozet">
+      <div class="entry-main">
+        <h2 class="reveal"><span class="pilcrow">~</span> Özet</h2>
+        <p class="reveal">
+          Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Yeni şeyler 
+          öğrenmeye kendimi geliştirmeye çalışıyorum
+        </p>
+      </div>
+      <aside class="entry-margin">
+       
+        <div class="margin-card reveal">
+          <p class="margin-label">konum</p>
+          <p class="margin-value">Trabzon, Türkiye</p>
+        </div>
+        <div class="margin-card reveal">
+          <p class="margin-label">ilgi alanları</p>
+          <div class="badge-row">
+            <span class="badge">web geliştirme</span>
+
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ================= ~2 EĞİTİM ================= -->
+    <section class="entry" id="egitim">
+      <div class="entry-main">
+        <h2 class="reveal"><span class="pilcrow">~</span>Eğitim</h2>
+
+        <div class="cv-item reveal">
+          <div class="cv-item-head">
+            <h3>Atatürk Üniversitesi <span class="cv-item-role">— Bilgisayar Mühendisliği (Lisans)</span></h3>
+            <span class="cv-item-date">2023 — Devam ediyor</span>
+          </div>
+          <ul class="cv-bullets">
+            <li>Genel not ortalaması: 3.02 / 4.00</li>
+          </ul>
+        </div>
+
+        <div class="cv-item reveal">
+          <div class="cv-item-head">
+            <h3>Akçaabat Fen Lisesi <span class="cv-item-role">— Sayısal Bölüm</span></h3>
+            <span class="cv-item-date">2019 — 2023</span>
+          </div>
+        </div>
+      </div>
+      <aside class="entry-margin">
+        <div class="margin-card reveal">
+          <p class="margin-label">zaman çizelgesi</p>
+          <ul class="timeline-list">
+            <li>
+              <span class="timeline-dot timeline-dot-current"></span>
+              <span class="timeline-text"><span class="timeline-year">2023 —</span> Atatürk Üniversitesi, Bilgisayar Mühendisliği</span>
+            </li>
+            <li>
+              <span class="timeline-dot"></span>
+              <span class="timeline-text"><span class="timeline-year">2019–2023</span> Trabzon Fen Lisesi</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ================= ~3 PROJELER ================= -->
+    <section class="entry" id="projeler">
+      <div class="entry-main">
+        <h2 class="reveal"><span class="pilcrow">~</span> Projeler</h2>
+
+        <div class="cv-item reveal">
+          <div class="cv-item-head">
+            <h3>Cafe/Restaurant Tracking System</h3>
+            <a class="cv-item-link" href="https://github.com/elanuryol/cafe-restaurant_tracking_project" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </div>
+          <ul class="cv-bullets">
+            <li>Restoranın günlük operasyonlarını dijital ortamda yönetmek için tasarlanmış web tabanlı bir uygulamadır.
+               Sistem, sipariş yönetimi, masa takibi, menü yönetimi, ödeme işlemleri ve stok kontrolü gibi işletme süreçlerini kolaylaştırırken;
+                müşterilerin menüyü görüntülemesine, çevrim içi rezervasyon yapmasına ve sipariş oluşturmasına da olanak tanır.
+              </li>
+          </ul>
+          <p class="stack-note">C# · MSSQL · HTML5 & CSS3 · ASP.NET Core (MVC)</p>
+        </div>
+
+        <div class="cv-item reveal">
+          <div class="cv-item-head">
+            <h3>Etkinlik Yönetim Sistemi</h3>
+            <a class="cv-item-link" href="https://github.com/elanuryol/etkinlik_yonetim_sistemi" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </div>
+          <ul class="cv-bullets">
+            <li>Etkinliklerin oluşturulması, planlanması ve yönetilmesini sağlayan web tabanlı bir uygulamadır.
+               Sistem; etkinlik oluşturma, kategori yönetimi, kontenjan takibi, duyuru paylaşımı ve kullanıcı yönetimi gibi yönetici işlemlerini kolaylaştırırken,
+                kullanıcıların etkinlikleri görüntülemesine, kayıt oluşturmasına ve etkinlik detaylarına kolayca erişmesine olanak tanır. 
                 </li>
-            </ul>
-        </nav>
-    </header>
+          </ul>
+          <p class="stack-note">PHP · SQL (MySQL) · HTML5 & CSS3 · JavaScript</p>
+        </div>
 
-    <main>
-        <section id="about" class="hero">
-            <div class="hero-text">
-                <h1>Merhaba, Ben [Adınız Soyadınız]</h1>
-                <h3>[Unvanınız / Bölümünüz]</h3>
-                <p>Buraya kendiniz hakkında kısa ve öz bir özet yazabilirsiniz. Hangi teknolojilerle ilgilendiğinizi, kariyer hedeflerinizi ve sizi neyin motive ettiğini anlatmak için harika bir alan.</p>
-                <div class="social-icons">
-                    <a href="https://github.com/github_kullanici_adiniz" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/linkedin_kullanici_adiniz" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:eposta@adresiniz.com"><i class="fas fa-envelope"></i></a>
-                </div>
-            </div>
-        </section>
+        
+      </div>
+    </section>
 
-        <section id="skills">
-            <h2><i class="fas fa-laptop-code"></i> Teknolojik Yetenekler</h2>
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3>Programlama Dilleri</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item"><i class="fab fa-c"></i> C#</div>
-                        <div class="skill-item"><i class="fab fa-php"></i> PHP</div>
-                        <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Frameworkler & Teknolojiler</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item"><i class="fas fa-network-wired"></i> ASP.NET Core</div>
-                        <div class="skill-item"><i class="mobile-icon">📱</i> Flutter / Dart</div>
-                        <div class="skill-item"><i class="fab fa-bootstrap"></i> Bootstrap</div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Araçlar & Veritabanı</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item"><i class="fas fa-database"></i> MySQL / SQL Server</div>
-                        <div class="skill-item"><i class="fab fa-git-alt"></i> Git & GitHub</div>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <!-- ================= ~4 YETKİNLİKLER ================= -->
+    <!-- <section class="entry" id="yetkinlik">
+      <div class="entry-main">
+        <h2 class="reveal"><span class="pilcrow">~</span> Yetkinlikler</h2>
 
-        <section id="education">
-            <h2><i class="fas fa-graduation-cap"></i> Eğitim Geçmişi</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <span class="timeline-date">2022 - Devam Ediyor</span>
-                    <h3>[Üniversite Adı]</h3>
-                    <p>[Bölüm Adı]</p>
-                </div>
-                <div class="timeline-item">
-                    <span class="timeline-date">2018 - 2022</span>
-                    <h3>[Lise Adı]</h3>
-                    <p>[Alan / Bölüm]</p>
-                </div>
-            </div>
-        </section>
+        <div class="skill-group reveal">
+          <p class="margin-label">diller</p>
+          <div class="badge-row">
+            <span class="badge">Python</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">C++</span>
+            <span class="badge">Java</span>
+            <span class="badge">SQL</span>
+          </div>
+        </div>
 
-        <section id="projects">
-            <h2><i class="fas fa-code"></i> GitHub Projelerim</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div>
-                        <h3>Proje Adı 1</h3>
-                        <p>Bu projenin ne işe yaradığını, hangi problemi çözdüğünü kısaca açıklayan bir cümle yazın.</p>
-                        <div class="project-tags">
-                            <span class="tag">C#</span>
-                            <span class="tag">ASP.NET Core</span>
-                        </div>
-                    </div>
-                    <a href="#" class="project-link" target="_blank">GitHub'da Gör <i class="fas fa-external-link-alt"></i></a>
-                </div>
-                <div class="project-card">
-                    <div>
-                        <h3>Proje Adı 2</h3>
-                        <p>Mobil uygulama veya web projenizin detayları, kullandığınız anahtar kütüphaneler.</p>
-                        <div class="project-tags">
-                            <span class="tag">Flutter</span>
-                            <span class="tag">Dart</span>
-                        </div>
-                    </div>
-                    <a href="#" class="project-link" target="_blank">GitHub'da Gör <i class="fas fa-external-link-alt"></i></a>
-                </div>
-                <div class="project-card">
-                    <div>
-                        <h3>Proje Adı 3</h3>
-                        <p>Geliştirdiğiniz bir diğer web uygulaması veya veri analizi projesi.</p>
-                        <div class="project-tags">
-                            <span class="tag">PHP</span>
-                            <span class="tag">MySQL</span>
-                        </div>
-                    </div>
-                    <a href="#" class="project-link" target="_blank">GitHub'da Gör <i class="fas fa-external-link-alt"></i></a>
-                </div>
-            </div>
-        </section>
-    </main>
+        <div class="skill-group reveal">
+          <p class="margin-label">frameworks &amp; kütüphaneler</p>
+          <div class="badge-row">
+            <span class="badge">React</span>
+            <span class="badge">Node.js</span>
+            <span class="badge">Bootstrap</span>
+            <span class="badge">Tailwind CSS</span>
+          </div>
+        </div>
 
-    <footer>
-        <p>&copy; 2026 [Adınız Soyadınız]. Tüm Hakları Saklıdır.</p>
-    </footer>
+        <div class="skill-group reveal">
+          <p class="margin-label">araçlar</p>
+          <div class="badge-row">
+            <span class="badge">Git</span>
+            <span class="badge">XAMPP</span>
+            <span class="badge">phpMyAdmin</span>
+            <span class="badge">XAMPP</span>
+            <span class="badge">Figma</span>
+            <span class="badge">Linux</span>
+          </div>
+        </div>
+      </div>
+      <aside class="entry-margin">
+        <div class="margin-card reveal">
+          <p class="margin-label">şu an öğreniyor</p>
+          <div class="badge-row">
+            <span class="badge">Rust</span>
+            <span class="badge">GraphQL</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+-->
+    <!-- ================= ~5 İLETİŞİM ================= -->
+    <section class="entry entry-contact" id="iletisim">
+      <div class="entry-main">
+        <h2 class="reveal"><span class="pilcrow">~</span> İletişim</h2>
+        <ul class="reference-list reveal">
+          <li>e-posta — <a href="mailto:elanur.yol.345@gmail.com">elanur.yol.345@gmail.com</a></li>
+          <li>github — <a href="https://github.com/elanuryol" target="_blank" rel="noopener noreferrer">https://github.com/elanuryol</a></li>
+          <li>linkedin — <a href="https://www.linkedin.com/in/elanur-yol/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/elanur-yol/</a></li>
+        </ul>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+  </main>
+
+  <footer class="colophon">
+    <span>Son güncelleme: Temmuz 2026</span>
+    <span id="status-theme">Tema: açık</span>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
