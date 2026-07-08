@@ -209,34 +209,63 @@
     color: var(--ink-dim);
   }
   
-  .entry-main sup a {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    color: var(--red);
-    text-decoration: none;
-    padding: 0 2px;
-  }
-  .entry-main sup a:hover { text-decoration: underline; }
+  /* CV Ã¶ÄŸesi: eÄŸitim / proje giriÅŸleri â€” baÅŸlÄ±k + tarih satÄ±rÄ±, madde iÅŸaretleri */
+  .cv-item { margin-bottom: 22px; }
+  .cv-item:last-child { margin-bottom: 0; }
   
-  .footnotes {
-    margin-top: 22px;
-    padding-top: 16px;
-    border-top: 1px dashed var(--rule);
+  .cv-item-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 16px;
+    margin-bottom: 6px;
   }
-  .footnotes li {
+  
+  .cv-item-head h3 {
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  
+  .cv-item-role { font-weight: 400; color: var(--ink-muted); }
+  
+  .cv-item-date {
     font-family: var(--font-mono);
     font-size: 12.5px;
     color: var(--ink-dim);
-    margin-bottom: 6px;
-    counter-increment: fn;
+    white-space: nowrap;
   }
-  .footnotes li::before {
-    content: counter(fn) ". ";
+  
+  .cv-item-link {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
     color: var(--red);
+    white-space: nowrap;
+    text-decoration: none;
   }
-  .footnotes { counter-reset: fn; }
-  .footnotes a { margin-left: 6px; color: var(--ink-dim); }
-  .footnotes a:hover { color: var(--red); }
+  .cv-item-link:hover { text-decoration: underline; }
+  
+  .cv-bullets { margin-top: 2px; }
+  .cv-bullets li {
+    position: relative;
+    padding-left: 16px;
+    color: var(--ink-muted);
+    margin-bottom: 4px;
+    max-width: 64ch;
+  }
+  .cv-bullets li::before {
+    content: "â€“";
+    position: absolute;
+    left: 0;
+    color: var(--ink-dim);
+  }
+  
+  /* Yetkinlikler: kategori gruplarÄ± (puanlama yok, dÃ¼z rozet listesi) */
+  .skill-group { margin-bottom: 20px; }
+  .skill-group:last-child { margin-bottom: 0; }
+  .skill-group .margin-label { margin-bottom: 8px; }
   
   /* =========================================================
      MARGIN DASHBOARD COLUMN
@@ -337,26 +366,6 @@
   }
   
   /* =========================================================
-     SKILLS FIGURE (SVG bar chart)
-     ========================================================= */
-  .skills-figure { margin-top: 20px; }
-  
-  .skills-figure svg {
-    width: 100%;
-    height: auto;
-    display: block;
-  }
-  
-  .skills-figure figcaption {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    color: var(--ink-dim);
-    text-align: center;
-    margin-top: 10px;
-    font-style: italic;
-  }
-  
-  /* =========================================================
      CONTACT
      ========================================================= */
   .reference-list { margin: 18px 0 22px; }
@@ -369,23 +378,6 @@
   }
   .reference-list a { color: var(--red); }
   .reference-list a:hover { text-decoration: underline; }
-  
-  .cta-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-family: var(--font-mono);
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--paper);
-    background: var(--ink);
-    border-radius: 6px;
-    padding: 12px 22px;
-    text-decoration: none;
-    transition: transform 150ms ease, box-shadow 150ms ease, background var(--transition);
-  }
-  .cta-button:hover { transform: translateY(-2px); box-shadow: var(--shadow); background: var(--red); }
-  .cta-button:active { transform: translateY(0); }
   
   /* =========================================================
      COLOPHON (footer)
