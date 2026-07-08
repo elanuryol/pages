@@ -1,137 +1,348 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kişisel Portfolyo | Online CV</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ada Yılmaz — Bilgisayar Mühendisliği Öğrencisi</title>
+<meta name="description" content="Ada Yılmaz'ın kişisel portfolyosu: hakkında, eğitim geçmişi, projeler ve iletişim bilgileri.">
+
+<!-- TODO: Kendi bilgilerinle güncelle — isim, unvan, açıklama vs. -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav class="nav-container">
-            <div class="logo">Portfolyo.cv</div>
-            <ul class="nav-links">
-                <li><a href="#about">Hakkımda</a></li>
-                <li><a href="#skills">Yetenekler</a></li>
-                <li><a href="#education">Eğitim</a></li>
-                <li><a href="#projects">Projeler</a></li>
-                <li>
-                    <button class="theme-toggle" id="themeSlider" aria-label="Tema Değiştir">
-                        <i class="fas fa-moon"></i>
-                    </button>
-                </li>
-            </ul>
-        </nav>
-    </header>
+<!-- ================= EDITOR CHROME ================= -->
+<header class="titlebar">
+  <div class="titlebar-left">
+    <span class="dot dot-red" aria-hidden="true"></span>
+    <span class="dot dot-yellow" aria-hidden="true"></span>
+    <span class="dot dot-green" aria-hidden="true"></span>
+    <span class="titlebar-path">~/ada-yilmaz/portfolyo</span>
+  </div>
 
-    <main>
-        <section id="about" class="hero">
-            <div class="hero-text">
-                <h1>Merhaba, Ben [Adınız Soyadınız]</h1>
-                <h3>[Unvanınız / Bölümünüz]</h3>
-                <p>Buraya kendiniz hakkında kısa ve öz bir özet yazabilirsiniz. Hangi teknolojilerle ilgilendiğinizi, kariyer hedeflerinizi ve sizi neyin motive ettiğini anlatmak için harika bir alan.</p>
-                <div class="social-icons">
-                    <a href="https://github.com/github_kullanici_adiniz" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/linkedin_kullanici_adiniz" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:eposta@adresiniz.com"><i class="fas fa-envelope"></i></a>
-                </div>
-            </div>
-        </section>
+  <nav class="tabs" aria-label="Bölümler arası gezinme">
+    <a href="#about" class="tab active" data-section="about">
+      <svg class="tab-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h8l4 4v8H2z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      about.md
+    </a>
+    <a href="#education" class="tab" data-section="education">
+      <svg class="tab-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h8l4 4v8H2z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      education.json
+    </a>
+    <a href="#projects" class="tab" data-section="projects">
+      <svg class="tab-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h8l4 4v8H2z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      projects.js
+    </a>
+    <a href="#skills" class="tab" data-section="skills">
+      <svg class="tab-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h8l4 4v8H2z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      skills.css
+    </a>
+    <a href="#contact" class="tab" data-section="contact">
+      <svg class="tab-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h8l4 4v8H2z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      contact.sh
+    </a>
+  </nav>
 
-        <section id="skills">
-            <h2><i class="fas fa-laptop-code"></i> Teknolojik Yetenekler</h2>
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3>Programlama Dilleri</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item"><i class="fab fa-c"></i> C#</div>
-                        <div class="skill-item"><i class="fab fa-php"></i> PHP</div>
-                        <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Frameworkler & Teknolojiler</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item"><i class="fas fa-network-wired"></i> ASP.NET Core</div>
-                        <div class="skill-item"><i class="mobile-icon">📱</i> Flutter / Dart</div>
-                        <div class="skill-item"><i class="fab fa-bootstrap"></i> Bootstrap</div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Araçlar & Veritabanı</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item"><i class="fas fa-database"></i> MySQL / SQL Server</div>
-                        <div class="skill-item"><i class="fab fa-git-alt"></i> Git & GitHub</div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Açık/koyu temayı değiştir" aria-pressed="false">
+    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="currentColor"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="12" y1="1.5" x2="12" y2="4.5"/><line x1="12" y1="19.5" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4.5" y2="12"/><line x1="19.5" y1="12" x2="22.5" y2="12"/><line x1="4.4" y1="4.4" x2="6.5" y2="6.5"/><line x1="17.5" y1="17.5" x2="19.6" y2="19.6"/><line x1="4.4" y1="19.6" x2="6.5" y2="17.5"/><line x1="17.5" y1="6.5" x2="19.6" y2="4.4"/></g></svg>
+  </button>
+</header>
 
-        <section id="education">
-            <h2><i class="fas fa-graduation-cap"></i> Eğitim Geçmişi</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <span class="timeline-date">2022 - Devam Ediyor</span>
-                    <h3>[Üniversite Adı]</h3>
-                    <p>[Bölüm Adı]</p>
-                </div>
-                <div class="timeline-item">
-                    <span class="timeline-date">2018 - 2022</span>
-                    <h3>[Lise Adı]</h3>
-                    <p>[Alan / Bölüm]</p>
-                </div>
-            </div>
-        </section>
+<main>
 
-        <section id="projects">
-            <h2><i class="fas fa-code"></i> GitHub Projelerim</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div>
-                        <h3>Proje Adı 1</h3>
-                        <p>Bu projenin ne işe yaradığını, hangi problemi çözdüğünü kısaca açıklayan bir cümle yazın.</p>
-                        <div class="project-tags">
-                            <span class="tag">C#</span>
-                            <span class="tag">ASP.NET Core</span>
-                        </div>
-                    </div>
-                    <a href="#" class="project-link" target="_blank">GitHub'da Gör <i class="fas fa-external-link-alt"></i></a>
-                </div>
-                <div class="project-card">
-                    <div>
-                        <h3>Proje Adı 2</h3>
-                        <p>Mobil uygulama veya web projenizin detayları, kullandığınız anahtar kütüphaneler.</p>
-                        <div class="project-tags">
-                            <span class="tag">Flutter</span>
-                            <span class="tag">Dart</span>
-                        </div>
-                    </div>
-                    <a href="#" class="project-link" target="_blank">GitHub'da Gör <i class="fas fa-external-link-alt"></i></a>
-                </div>
-                <div class="project-card">
-                    <div>
-                        <h3>Proje Adı 3</h3>
-                        <p>Geliştirdiğiniz bir diğer web uygulaması veya veri analizi projesi.</p>
-                        <div class="project-tags">
-                            <span class="tag">PHP</span>
-                            <span class="tag">MySQL</span>
-                        </div>
-                    </div>
-                    <a href="#" class="project-link" target="_blank">GitHub'da Gör <i class="fas fa-external-link-alt"></i></a>
-                </div>
-            </div>
-        </section>
-    </main>
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="pane">
+    <div class="pane-header">
+      <span class="pane-filename">about.md</span>
+      <span class="pane-meta">UTF-8 · Markdown</span>
+    </div>
+    <div class="pane-body">
+      <div class="gutter" aria-hidden="true"></div>
+      <div class="code-content">
 
-    <footer>
-        <p>&copy; 2026 [Adınız Soyadınız]. Tüm Hakları Saklıdır.</p>
-    </footer>
+        <div class="line comment reveal">/**</div>
+        <div class="line comment reveal"> &nbsp;* hakkımda</div>
+        <div class="line comment reveal"> &nbsp;*/</div>
+        <div class="line reveal">&nbsp;</div>
 
-    <script src="script.js"></script>
+        <div class="line hero-name reveal">
+          <h1><span class="punct">const</span> <span class="key">developer</span> <span class="punct">=</span></h1>
+        </div>
+
+        <div class="line hero-title reveal">
+          <p class="role-title">Merhaba, ben <span class="string">Ada Yılmaz</span> 👋</p>
+          <p class="role-subtitle">Bilgisayar Mühendisliği Öğrencisi &amp; Yazılım Geliştirici</p>
+        </div>
+
+        <div class="line reveal">&nbsp;</div>
+
+        <div class="line bio reveal">
+          <p>
+            <span class="key">bio</span><span class="punct">:</span> <span class="string">`Web geliştirme ve makine öğrenmesi alanlarına
+            ilgi duyan, öğrendiğini küçük projelerle pekiştirmeyi seven bir mühendislik öğrencisiyim.
+            Temiz kod yazmayı, açık kaynağa katkı vermeyi ve yeni teknolojileri denemeyi seviyorum.
+            Şu an <strong>[buraya güncel odak alanını yaz]</strong> üzerine çalışıyorum.`</span>
+          </p>
+        </div>
+
+        <div class="line reveal">&nbsp;</div>
+
+        <div class="line meta-row reveal">
+          <span class="key">konum</span><span class="punct">:</span> <span class="string">"Trabzon, Türkiye"</span>
+        </div>
+
+        <div class="line meta-row reveal">
+          <span class="key">ilgiAlanlari</span><span class="punct">:</span>
+          <span class="tag-inline">web geliştirme</span>
+          <span class="tag-inline">makine öğrenmesi</span>
+          <span class="tag-inline">açık kaynak</span>
+        </div>
+
+        <div class="line reveal">&nbsp;</div>
+
+        <div class="line social-row reveal">
+          <a class="social-link" href="https://github.com/kullanici-adi" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.5c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>
+            github.com/kullanici-adi
+          </a>
+          <a class="social-link" href="https://linkedin.com/in/kullanici-adi" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M14.82 0H1.18C.53 0 0 .53 0 1.18v13.64C0 15.47.53 16 1.18 16h13.64c.65 0 1.18-.53 1.18-1.18V1.18C16 .53 15.47 0 14.82 0zM4.75 13.4H2.4V6h2.35zM3.58 4.98a1.36 1.36 0 1 1 0-2.72 1.36 1.36 0 0 1 0 2.72zM13.6 13.4h-2.35V9.8c0-.86-.02-1.96-1.2-1.96-1.2 0-1.38.94-1.38 1.9v3.66H6.32V6h2.26v1.01h.03c.31-.6 1.08-1.23 2.23-1.23 2.39 0 2.76 1.57 2.76 3.62z"/></svg>
+            linkedin.com/in/kullanici-adi
+          </a>
+          <a class="social-link" href="mailto:ada.yilmaz@example.com">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M1.5 3h13a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-13a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm.5 1.7V12h12V4.7L8 9.2 2 4.7z"/></svg>
+            ada.yilmaz@example.com
+          </a>
+        </div>
+
+        <div class="line closing-brace reveal">};</div>
+
+      </div>
+    </div>
+    <a class="scroll-hint" href="#education" aria-label="Sonraki bölüme git">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 16 4 8l1.4-1.4L12 13.2l6.6-6.6L20 8z"/></svg>
+    </a>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education" class="pane">
+    <div class="pane-header">
+      <span class="pane-filename">education.json</span>
+      <span class="pane-meta">UTF-8 · JSON</span>
+    </div>
+    <div class="pane-body">
+      <div class="gutter" aria-hidden="true"></div>
+      <div class="code-content">
+
+        <div class="line reveal">[</div>
+
+        <div class="line reveal edu-block">
+          <div class="edu-card">
+            <p class="punct">{</p>
+            <p class="edu-line"><span class="key">kurum</span><span class="punct">:</span> <span class="string">"Karadeniz Teknik Üniversitesi"</span><span class="punct">,</span></p>
+            <p class="edu-line"><span class="key">bolum</span><span class="punct">:</span> <span class="string">"Bilgisayar Mühendisliği (Lisans)"</span><span class="punct">,</span></p>
+            <p class="edu-line"><span class="key">tarih</span><span class="punct">:</span> <span class="string">"2022 — 2026 (Devam ediyor)"</span><span class="punct">,</span></p>
+            <p class="edu-line"><span class="key">detay</span><span class="punct">:</span> <span class="string">"Genel not ortalaması: 3.42 / 4.00 — [buraya ilgili dersleri/başarıları yaz]"</span></p>
+            <p class="punct">},</p>
+          </div>
+        </div>
+
+        <div class="line reveal edu-block">
+          <div class="edu-card">
+            <p class="punct">{</p>
+            <p class="edu-line"><span class="key">kurum</span><span class="punct">:</span> <span class="string">"Trabzon Fen Lisesi"</span><span class="punct">,</span></p>
+            <p class="edu-line"><span class="key">bolum</span><span class="punct">:</span> <span class="string">"Sayısal Bölüm"</span><span class="punct">,</span></p>
+            <p class="edu-line"><span class="key">tarih</span><span class="punct">:</span> <span class="string">"2018 — 2022"</span><span class="punct">,</span></p>
+            <p class="edu-line"><span class="key">detay</span><span class="punct">:</span> <span class="string">"Bölüm ikinciliği — [buraya varsa başka detay yaz]"</span></p>
+            <p class="punct">}</p>
+          </div>
+        </div>
+
+        <div class="line reveal">]</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="pane">
+    <div class="pane-header">
+      <span class="pane-filename">projects.js</span>
+      <span class="pane-meta">UTF-8 · JavaScript</span>
+    </div>
+    <div class="pane-body">
+      <div class="gutter" aria-hidden="true"></div>
+      <div class="code-content">
+
+        <div class="line reveal"><span class="punct">const</span> <span class="key">projects</span> <span class="punct">= [</span></div>
+
+        <div class="line reveal project-grid-line">
+          <div class="project-grid">
+
+            <article class="project-card">
+              <div class="project-card-top">
+                <h3><span class="fn">projeAdi</span><span class="punct">:</span> <span class="string">"Proje Bir"</span></h3>
+                <div class="project-links">
+                  <a href="https://github.com/kullanici-adi/proje-bir" target="_blank" rel="noopener noreferrer" aria-label="GitHub deposu — Proje Bir">
+                    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.5c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>
+                  </a>
+                </div>
+              </div>
+              <p class="project-desc">Kısa açıklama: bu projenin ne yaptığı, hangi problemi çözdüğü ve öne çıkan bir özelliği. [Buraya kendi açıklamanı yaz.]</p>
+              <div class="project-tags">
+                <span class="tag-inline">React</span>
+                <span class="tag-inline">Node.js</span>
+                <span class="tag-inline">MongoDB</span>
+              </div>
+              <a class="project-demo" href="#" target="_blank" rel="noopener noreferrer">canlı demo →</a>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card-top">
+                <h3><span class="fn">projeAdi</span><span class="punct">:</span> <span class="string">"Proje İki"</span></h3>
+                <div class="project-links">
+                  <a href="https://github.com/kullanici-adi/proje-iki" target="_blank" rel="noopener noreferrer" aria-label="GitHub deposu — Proje İki">
+                    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.5c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>
+                  </a>
+                </div>
+              </div>
+              <p class="project-desc">Kısa açıklama: bu projenin ne yaptığı, hangi problemi çözdüğü ve öne çıkan bir özelliği. [Buraya kendi açıklamanı yaz.]</p>
+              <div class="project-tags">
+                <span class="tag-inline">Python</span>
+                <span class="tag-inline">Flask</span>
+                <span class="tag-inline">scikit-learn</span>
+              </div>
+              <a class="project-demo" href="#" target="_blank" rel="noopener noreferrer">canlı demo →</a>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card-top">
+                <h3><span class="fn">projeAdi</span><span class="punct">:</span> <span class="string">"Proje Üç"</span></h3>
+                <div class="project-links">
+                  <a href="https://github.com/kullanici-adi/proje-uc" target="_blank" rel="noopener noreferrer" aria-label="GitHub deposu — Proje Üç">
+                    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.5c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>
+                  </a>
+                </div>
+              </div>
+              <p class="project-desc">Kısa açıklama: bu projenin ne yaptığı, hangi problemi çözdüğü ve öne çıkan bir özelliği. [Buraya kendi açıklamanı yaz.]</p>
+              <div class="project-tags">
+                <span class="tag-inline">C++</span>
+                <span class="tag-inline">OpenGL</span>
+              </div>
+              <a class="project-demo" href="#" target="_blank" rel="noopener noreferrer">canlı demo →</a>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="line reveal">];</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="pane">
+    <div class="pane-header">
+      <span class="pane-filename">skills.css</span>
+      <span class="pane-meta">UTF-8 · CSS</span>
+    </div>
+    <div class="pane-body">
+      <div class="gutter" aria-hidden="true"></div>
+      <div class="code-content">
+
+        <div class="line reveal skill-block">
+          <p class="selector">.diller {</p>
+          <div class="badge-row">
+            <span class="badge">Python</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">C++</span>
+            <span class="badge">Java</span>
+            <span class="badge">SQL</span>
+          </div>
+          <p class="selector">}</p>
+        </div>
+
+        <div class="line reveal skill-block">
+          <p class="selector">.frameworks {</p>
+          <div class="badge-row">
+            <span class="badge">React</span>
+            <span class="badge">Node.js</span>
+            <span class="badge">Django</span>
+            <span class="badge">Tailwind CSS</span>
+          </div>
+          <p class="selector">}</p>
+        </div>
+
+        <div class="line reveal skill-block">
+          <p class="selector">.araclar {</p>
+          <div class="badge-row">
+            <span class="badge">Git</span>
+            <span class="badge">Docker</span>
+            <span class="badge">Figma</span>
+            <span class="badge">Linux</span>
+          </div>
+          <p class="selector">}</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="pane pane-last">
+    <div class="pane-header">
+      <span class="pane-filename">contact.sh</span>
+      <span class="pane-meta">UTF-8 · Shell</span>
+    </div>
+    <div class="pane-body">
+      <div class="gutter" aria-hidden="true"></div>
+      <div class="code-content">
+
+        <div class="line reveal terminal-line"><span class="prompt">$</span> whoami</div>
+        <div class="line reveal terminal-output">ada-yilmaz</div>
+        <div class="line reveal">&nbsp;</div>
+
+        <div class="line reveal terminal-line"><span class="prompt">$</span> cat contact.txt</div>
+        <div class="line reveal terminal-output">e-posta &nbsp;&nbsp;ada.yilmaz@example.com</div>
+        <div class="line reveal terminal-output">github &nbsp;&nbsp;&nbsp;github.com/kullanici-adi</div>
+        <div class="line reveal terminal-output">linkedin&nbsp;&nbsp;linkedin.com/in/kullanici-adi</div>
+        <div class="line reveal">&nbsp;</div>
+
+        <div class="line reveal terminal-line"><span class="prompt">$</span> ./mesaj_gonder.sh</div>
+        <div class="line reveal cta-row">
+          <a class="cta-button" href="mailto:ada.yilmaz@example.com?subject=Merhaba%20Ada&body=Merhaba%2C%0A%0A">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M1.5 3h13a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-13a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm.5 1.7V12h12V4.7L8 9.2 2 4.7z"/></svg>
+            mesaj gönder
+          </a>
+          <span class="terminal-cursor" aria-hidden="true"></span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="statusbar">
+  <div class="statusbar-left">
+    <span id="status-section">about.md</span>
+  </div>
+  <div class="statusbar-right">
+    <span id="status-theme">Tema: koyu</span>
+    <span>UTF-8</span>
+    <a href="https://github.com/kullanici-adi" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.5c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>
+    </a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
